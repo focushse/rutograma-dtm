@@ -1,0 +1,18 @@
+# Código fuente editable sin ofuscar (nunca subir al repositorio público)
+src_dev/
+
+# Paquetes distribuibles locales y scripts antiguos
+dist/
+build_usb.py
+
+# Dependencias Node y temporales
+node_modules/
+package-lock.json
+__pycache__/
+.agents/
+.codex/
+*.log
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store
