@@ -25,6 +25,7 @@ const SCRIPT_FILES = [
   "js/tracker.js",
   "js/engine.js",
   "js/export.js",
+  "js/pdf.js",
   "app.js"
 ];
 
@@ -115,7 +116,7 @@ function main() {
 
   const cssLinkTag = '<link rel="stylesheet" href="styles.css">';
   const scriptsBlockPattern =
-    /\s*<script src="js\/constants\.js"><\/script>\s*<script src="js\/tracker\.js"><\/script>\s*<script src="js\/engine\.js"><\/script>\s*<script src="js\/export\.js"><\/script>\s*<script src="app\.js"><\/script>/;
+    /\s*<script src="js\/constants\.js"><\/script>\s*<script src="js\/tracker\.js"><\/script>\s*<script src="js\/engine\.js"><\/script>\s*<script src="js\/export\.js"><\/script>\s*<script src="js\/pdf\.js"><\/script>\s*<script src="app\.js"><\/script>/;
 
   if (!srcHtml.includes(cssLinkTag)) {
     throw new Error('No se encontro <link rel="stylesheet" href="styles.css"> en src_dev/index.html');
