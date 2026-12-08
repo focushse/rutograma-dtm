@@ -1,8 +1,11 @@
 # Código fuente editable sin ofuscar (nunca subir al repositorio público)
 src_dev/
 
-# Paquetes distribuibles locales y scripts antiguos
+# Paquetes distribuibles locales, app nativa PRO y materiales de marketing
 dist/
+android_pro/
+playstore_assets/
+marketing/
 build_usb.py
 
 # Dependencias Node y temporales
